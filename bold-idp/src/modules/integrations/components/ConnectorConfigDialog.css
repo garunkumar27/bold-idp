@@ -1,0 +1,443 @@
+/* Modal overlay and panel */
+.connector-dialog-overlay {
+  position: fixed;
+  inset: 0;
+  background: var(--bds-bg-brand-solid);
+  backdrop-filter: blur(2px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 20px;
+  animation: connectorFadeIn 0.15s ease-out;
+}
+
+@keyframes connectorFadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.connector-dialog-panel {
+  background: var(--bds-bg-primary);
+  border-radius: var(--bds-radius-xl);
+  max-width: 680px;
+  width: 100%;
+  max-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 20px 45px -10px rgba(15, 23, 42, 0.25), 0 0 0 1px rgba(15, 23, 42, 0.08);
+  overflow: hidden;
+  animation: connectorScaleUp 0.18s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes connectorScaleUp {
+  from {
+    opacity: 0;
+    transform: scale(0.96) translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+/* Header */
+.connector-dialog-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 22px 24px 18px;
+  border-bottom: 1px solid var(--bds-border-secondary);
+}
+
+.connector-dialog-title-group {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  flex: 1;
+  min-width: 0;
+}
+
+.connector-dialog-icon-badge {
+  font-size: 26px;
+  line-height: 1;
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  background: var(--bds-bg-brand-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border: 1px solid var(--bds-border-brand);
+}
+
+.connector-dialog-header h2 {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--bds-text-brand-strong);
+  line-height: 1.3;
+}
+
+.connector-dialog-description {
+  margin: 4px 0 0;
+  color: var(--bds-text-brand-strong);
+  font-size: 0.875rem;
+  line-height: 1.4;
+}
+
+.connector-dialog-close {
+  background: transparent;
+  border: none;
+  font-size: 20px;
+  line-height: 1;
+  color: var(--bds-text-on-brand);
+  cursor: pointer;
+  padding: 6px;
+  border-radius: 6px;
+  transition: all 0.15s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+}
+
+.connector-dialog-close:hover {
+  background: var(--bds-bg-brand-light);
+  color: var(--bds-text-brand-strong);
+}
+
+/* Body scrollable */
+.connector-dialog-body {
+  padding: 20px 24px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Network Team Box */
+.connector-dialog-network-box {
+  background: var(--bds-bg-brand-light);
+  border: 1px solid var(--bds-border-brand);
+  border-radius: var(--bds-radius-md);
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.connector-dialog-network-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: none;
+  letter-spacing: 0.04em;
+  color: var(--bds-text-brand-strong);
+}
+
+.connector-dialog-network-text {
+  margin: 0;
+  color: var(--bds-text-brand-strong);
+  font-size: 0.875rem;
+  line-height: 1.45;
+}
+
+/* Info 2-column cards */
+.connector-dialog-info-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.connector-dialog-info-card {
+  background: var(--bds-bg-secondary);
+  border: 1px solid var(--bds-border-brand);
+  border-radius: var(--bds-radius-md);
+  padding: 12px 14px;
+}
+
+.connector-dialog-info-label {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: none;
+  letter-spacing: 0.05em;
+  color: var(--bds-text-brand-strong);
+  margin-bottom: 4px;
+}
+
+.connector-dialog-info-content {
+  margin: 0;
+  color: var(--bds-text-brand-strong);
+  font-size: 0.84rem;
+  line-height: 1.4;
+}
+
+/* Fields */
+.connector-dialog-field-group {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.connector-dialog-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.connector-dialog-field-label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--bds-text-brand-strong);
+}
+
+.connector-dialog-required {
+  color: var(--bds-text-error);
+  margin-left: 2px;
+}
+
+.connector-dialog-network-tag {
+  font-size: 0.7rem;
+  font-weight: 600;
+  background: var(--bds-bg-brand-light);
+  color: var(--bds-text-brand-strong);
+  padding: 2px 7px;
+  border-radius: 4px;
+  text-transform: none;
+  letter-spacing: 0.03em;
+}
+
+.connector-dialog-input {
+  width: 100%;
+  padding: 9px 12px;
+  border: 1px solid var(--bds-border-brand);
+  border-radius: 6px;
+  font-size: 0.875rem;
+  color: var(--bds-text-brand-strong);
+  background: var(--bds-bg-primary);
+  transition: all 0.15s ease;
+  box-sizing: border-box;
+}
+
+.connector-dialog-input:focus {
+  outline: none;
+  border-color: var(--bds-border-brand);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+.connector-dialog-input::placeholder {
+  color: var(--bds-text-on-brand);
+}
+
+.connector-dialog-help {
+  font-size: 0.75rem;
+  color: var(--bds-text-brand-strong);
+  line-height: 1.35;
+}
+
+/* Notice box */
+.connector-dialog-notice {
+  background: var(--bds-bg-warning-light);
+  border: 1px solid var(--bds-border-warning);
+  border-radius: var(--bds-radius-md);
+  padding: 10px 14px;
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 0.78rem;
+  color: var(--bds-text-warning);
+  line-height: 1.4;
+}
+
+.connector-dialog-notice p {
+  margin: 0;
+}
+
+/* Error message */
+.connector-dialog-error {
+  background: var(--bds-bg-error-light);
+  border: 1px solid var(--bds-border-error);
+  color: var(--bds-text-error);
+  padding: 10px 14px;
+  border-radius: 6px;
+  font-size: 0.825rem;
+}
+
+/* Footer */
+.connector-dialog-footer {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+  padding: 16px 24px;
+  border-top: 1px solid var(--bds-border-secondary);
+  background: var(--bds-bg-secondary);
+}
+
+.connector-dialog-btn-secondary {
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  background: var(--bds-bg-primary);
+  border: 1px solid var(--bds-border-brand);
+  color: var(--bds-text-brand-strong);
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.connector-dialog-btn-secondary:hover:not(:disabled) {
+  background: var(--bds-bg-brand-light);
+  border-color: var(--bds-border-brand);
+}
+
+.connector-dialog-btn-primary {
+  padding: 8px 18px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  background: var(--bds-bg-brand-solid);
+  color: var(--bds-text-on-brand);
+}
+
+.connector-dialog-btn-primary:hover:not(:disabled) {
+  background: var(--bds-bg-brand-solid);
+}
+
+/* Grid action cell: button + toggle */
+.connector-grid-action-cell {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Connect button (primary blue) */
+.connector-btn-connect {
+  padding: 5px 12px;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  background: var(--bds-bg-brand-solid);
+  border: 1px solid var(--bds-border-brand);
+  color: var(--bds-text-on-brand);
+  cursor: pointer;
+  transition: all 0.15s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.connector-btn-connect:hover:not(:disabled) {
+  background: var(--bds-bg-brand-solid);
+  border-color: var(--bds-border-brand);
+}
+
+/* Disconnect button (soft danger) */
+.connector-btn-disconnect {
+  padding: 5px 12px;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  background: var(--bds-bg-error-light);
+  border: 1px solid var(--bds-border-error);
+  color: var(--bds-text-error);
+  cursor: pointer;
+  transition: all 0.15s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.connector-btn-disconnect:hover:not(:disabled) {
+  background: var(--bds-bg-error-light);
+  border-color: var(--bds-border-error);
+  color: var(--bds-text-error);
+}
+
+.connector-btn-disabled {
+  opacity: 0.45;
+  cursor: not-allowed !important;
+  pointer-events: none;
+}
+
+/* Edit toggle switch */
+.connector-toggle-wrapper {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  user-select: none;
+  font-size: 0.72rem;
+  color: var(--bds-text-brand-strong);
+  font-weight: 500;
+}
+
+.connector-toggle-switch {
+  position: relative;
+  display: inline-block;
+  width: 32px;
+  height: 18px;
+}
+
+.connector-toggle-switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+  margin: 0;
+}
+
+.connector-toggle-slider {
+  position: absolute;
+  cursor: pointer;
+  inset: 0;
+  background-color: var(--bds-bg-brand-solid);
+  transition: 0.2s;
+  border-radius: 18px;
+}
+
+.connector-toggle-slider:before {
+  position: absolute;
+  content: "";
+  height: 12px;
+  width: 12px;
+  left: 3px;
+  bottom: 3px;
+  background-color: var(--bds-bg-primary);
+  transition: 0.2s;
+  border-radius: 50%;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+.connector-toggle-switch input:checked + .connector-toggle-slider {
+  background-color: var(--bds-bg-brand-solid);
+}
+
+.connector-toggle-switch input:checked + .connector-toggle-slider:before {
+  transform: translateX(14px);
+}
+
+.connector-toggle-label {
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.connector-toggle-label.editable {
+  color: var(--bds-text-brand-strong);
+}
+
+.connector-toggle-label.readonly {
+  color: var(--bds-text-on-brand);
+}

@@ -1,0 +1,233 @@
+﻿src\app\layouts\MainLayout.tsx:49: Skip to main content
+src\app\layouts\MainLayout.tsx:59: Toggle theme
+src\features\document-inbox\pages\documentGridCells.tsx:115: Approved by a reviewer
+src\features\document-inbox\pages\documentGridCells.tsx:123: No export
+src\features\document-inbox\pages\documentGridCells.tsx:74: Select all documents on this page
+src\features\document-inbox\pages\DocumentInboxPageV2.tsx:491: Document status summary
+src\features\document-inbox\pages\DocumentInboxPageV2.tsx:532: More statuses
+src\features\document-inbox\pages\DocumentInboxPageV2.tsx:544: More statuses
+src\features\document-inbox\pages\DocumentInboxPageV2.tsx:568: Export filter
+src\features\document-inbox\pages\DocumentInboxPageV2.tsx:583: Search by name, type, schema or ID
+src\features\document-inbox\pages\DocumentInboxPageV2.tsx:611: Document filters
+src\features\document-inbox\pages\DocumentInboxPageV2.tsx:679: Selected documents
+src\features\document-inbox\pages\DocumentInboxPageV2.tsx:694: Document repository grid
+src\features\documents\components\LifecycleTimeline.tsx:46: Document progress meter
+src\features\documents\delete\DeleteDocumentsDialog.tsx:60: I understand this cannot be undone
+src\features\documents\reprocess\ReprocessMenu.tsx:53: Reprocess documents
+src\features\document-status\LifecycleIndicator.tsx:15: Processing lifecycle
+src\features\document-status\ProgressSummary.tsx:23: Processing summary
+src\features\history\components\HistoryFilters.tsx:30: Filter history
+src\features\history\components\HistoryFilters.tsx:80: Date range
+src\features\history\components\HistorySummary.tsx:7: History summary
+src\features\history\components\HistoryTimeline.tsx:16: Loading history
+src\features\history\components\HistoryTimeline.tsx:29: Unable to load history
+src\features\history\components\HistoryTimeline.tsx:44: History timeline
+src\features\review-workspace\components\EnterpriseReviewWorkspacePage.tsx:139: Selected field details
+src\features\review-workspace\components\EnterpriseReviewWorkspacePage.tsx:402: Extracted fields
+src\features\review-workspace\components\EnterpriseReviewWorkspacePage.tsx:418: Extracted fields
+src\features\review-workspace\components\ExtractionReviewPanel.tsx:355: Extraction fields
+src\features\review-workspace\components\ExtractionReviewPanel.tsx:378: Field filters
+src\features\review-workspace\components\HighlightOverlayLayer.tsx:15: Highlight not available
+src\features\review-workspace\components\ReviewActivityTimeline.tsx:16: Activity history
+src\features\review-workspace\components\ReviewActivityTimeline.tsx:25: Loading activity history
+src\features\review-workspace\components\ReviewAuditPanel.tsx:23: Review audit trail
+src\features\review-workspace\components\ReviewAuditPanel.tsx:54: Review events
+src\features\review-workspace\components\ReviewOutcomeDialogs.tsx:110: Release review lock
+src\features\review-workspace\components\ReviewOutcomeDialogs.tsx:135: Unsaved changes
+src\features\review-workspace\components\ReviewOutcomeDialogs.tsx:221: Approve review
+src\features\review-workspace\components\ReviewOutcomeDialogs.tsx:343: Reject review
+src\features\review-workspace\components\ReviewOutcomeDialogs.tsx:363: Select a reason
+src\features\review-workspace\components\ReviewOutcomeDialogs.tsx:69: Close dialog
+src\features\review-workspace\components\ReviewOutcomeDialogs.tsx:83: Inactivity warning
+src\features\review-workspace\components\ReviewOutcomeDialogs.tsx:93: Document available for review
+src\features\review-workspace\components\ReviewOutcomeNotice.tsx:32: Dismiss notification
+src\features\review-workspace\components\ReviewProgressWidget.tsx:12: Review progress
+src\features\review-workspace\components\ReviewProgressWidget.tsx:20: Review completion
+src\features\review-workspace\components\ReviewStatsStrip.tsx:12: Review statistics loading
+src\features\review-workspace\components\ReviewStatsStrip.tsx:21: Review statistics
+src\features\review-workspace\components\SchemaChoiceBanner.tsx:23: Schema choice
+src\features\review-workspace\components\SelectedFieldInspector.tsx:13: Selected field details
+src\features\review-workspace\components\SelectedFieldInspector.tsx:25: Selected field confidence
+src\features\review-workspace\components\StructuredReviewForm.tsx:104: Data form
+src\features\review-workspace\components\TableReviewGrid.tsx:154: Accept row
+src\features\review-workspace\components\TableReviewGrid.tsx:162: Delete row
+src\features\review-workspace\fieldReview\ExportBadgeButton.tsx:7: View export details
+src\features\review-workspace\fieldReview\ExportDrawer.tsx:76: Export details
+src\features\review-workspace\fieldReview\ExportDrawer.tsx:88: Close export details
+src\features\review-workspace\fieldReview\ExportDrawer.tsx:94: Export sections
+src\features\review-workspace\fieldReview\ExportInformation.tsx:19: Export information
+src\features\review-workspace\pages\EnterpriseReviewWorkspacePage.tsx:360: Document metadata
+src\features\review-workspace\pages\EnterpriseReviewWorkspacePage.tsx:372: Review actions
+src\features\review-workspace\pages\EnterpriseReviewWorkspacePage.tsx:419: Dismiss notification
+src\features\review-workspace\pages\EnterpriseReviewWorkspacePage.tsx:423: Review workspace sections
+src\features\review-workspace\pages\EnterpriseReviewWorkspacePage.tsx:434: Document viewer
+src\features\review-workspace\pages\EnterpriseReviewWorkspacePage.tsx:458: Extraction review
+src\features\review-workspace\pages\EnterpriseReviewWorkspacePage.tsx:48: Loading review workspace
+src\features\review-workspace\pages\ReviewQueuePage.tsx:129: No export
+src\features\review-workspace\pages\ReviewQueuePage.tsx:158: Review queue
+src\features\review-workspace\pages\ReviewQueuePage.tsx:450: Review queue
+src\features\review-workspace\pages\ReviewQueuePage.tsx:464: Filter by review status
+src\features\review-workspace\pages\ReviewQueuePage.tsx:490: Loading review queue…
+src\features\review-workspace\pages\ReviewQueuePage.tsx:521: Review work items
+src\features\review-workspace\pages\ReviewWorkspacePage.tsx:152: Extracted fields
+src\features\review-workspace\pages\ReviewWorkspacePage.tsx:168: Extraction data
+src\features\review-workspace\pages\workspace\workspaceParts.tsx:96: Selected field details
+src\features\schema-management\catalog\components\DuplicatePackageDialog.tsx:129: Select source schema
+src\features\schema-management\catalog\components\PackageUsageNotice.tsx:16: Documents using this schema
+src\features\schema-management\catalog\components\SchemaCatalogGrid.tsx:207: Schema packages
+src\features\schema-management\catalog\components\SchemaCreationDialog.tsx:132: Select category
+src\features\schema-management\import\components\PackageImportShell.tsx:105: Import steps
+src\features\schema-management\import\components\PackageImportShell.tsx:145: Name conflicts
+src\features\schema-management\import\components\PackageImportShell.tsx:146: Import warnings
+src\features\schema-management\workspace\components\AddFieldDialog.tsx:135: Confidence threshold
+src\features\schema-management\workspace\components\ClassifierAdvancedRules.tsx:124: Add a keyword
+src\features\schema-management\workspace\components\ClassifierAdvancedRules.tsx:124: New keyword
+src\features\schema-management\workspace\components\ClassifierEditorPanel.tsx:127: Classifier validation summary
+src\features\schema-management\workspace\components\ClassifierEditorPanel.tsx:84: Classification fields
+src\features\schema-management\workspace\components\ClassifierRulesPanel.tsx:104: Classifier rules
+src\features\schema-management\workspace\components\ClassifierRulesPanel.tsx:80: Select rule type
+src\features\schema-management\workspace\components\ClassifierRulesPanel.tsx:88: Classifier rules empty state
+src\features\schema-management\workspace\components\ClassifierRulesPanel.tsx:99: Classifier validation summary
+src\features\schema-management\workspace\components\DestinationMappingPanel.tsx:145: Destination mapping
+src\features\schema-management\workspace\components\DestinationMappingPanel.tsx:154: Destination mapping grid
+src\features\schema-management\workspace\components\DestinationMappingPanel.tsx:200: Mapping problems
+src\features\schema-management\workspace\components\DocumentationPanel.tsx:13: Markdown preview
+src\features\schema-management\workspace\components\DocumentationPanel.tsx:31: Documentation markdown
+src\features\schema-management\workspace\components\DocumentationPanel.tsx:33: Documentation preview
+src\features\schema-management\workspace\components\MappingEntriesPanel.tsx:179: Export field mapping
+src\features\schema-management\workspace\components\MappingEntriesPanel.tsx:224: Sample payload
+src\features\schema-management\workspace\components\SchemaChangeDialog.tsx:25: Schema change dialog
+src\features\schema-management\workspace\components\SchemaChangeDialog.tsx:26: Apply these schema changes?
+src\features\schema-management\workspace\components\SchemaChangeDialog.tsx:41: Business rule changes
+src\features\schema-management\workspace\components\SchemaChangeDialog.tsx:48: Destinations affected
+src\features\schema-management\workspace\components\SchemaDefinitionDesigner.tsx:115: Schema designer banner
+src\features\schema-management\workspace\components\SchemaRulesSection.tsx:111: Rules empty state
+src\features\schema-management\workspace\components\SchemaRulesSection.tsx:118: Rules grid
+src\features\schema-management\workspace\components\SchemaRulesSection.tsx:139: Message shown to the reviewer
+src\features\schema-management\workspace\components\TestAssetsPanel.tsx:36: Test assets empty state
+src\features\schema-management\workspace\components\TestAssetsPanel.tsx:44: Test assets validation summary
+src\features\schema-management\workspace\components\ValidationPanel.tsx:279: Field validation rules
+src\features\schema-management\workspace\components\ValidationPanel.tsx:32: Package validation
+src\features\schema-management\workspace\components\ValidationPanel.tsx:354: Validation settings errors
+src\features\schema-management\workspace\components\ValidationPanel.tsx:38: Validation empty state
+src\features\schema-management\workspace\components\ValidationPanel.tsx:50: Validation unavailable
+src\features\schema-management\workspace\components\ValidationPanel.tsx:58: Validation failed
+src\features\schema-management\workspace\components\ValidationPanel.tsx:66: Validation results
+src\features\schema-management\workspace\components\ValidationPanel.tsx:68: Validation summary
+src\features\schema-management\workspace\components\ValidationPanel.tsx:73: Validation errors
+src\features\schema-management\workspace\components\ValidationPanel.tsx:81: Validation warnings
+src\features\schema-management\workspace\SchemaPackageEditor.tsx:438: Schema editor error
+src\features\schema-management\workspace\SchemaPackageEditor.tsx:584: Schema editor
+src\features\schema-management\workspace\SchemaPackageEditor.tsx:610: Package files
+src\features\schema-management\workspace\SchemaPackageEditor.tsx:635: Editor view
+src\features\schema-management\workspace\SchemaPackageEditor.tsx:643: JSON editor
+src\features\schema-management\workspace\SchemaPackageEditor.tsx:647: Schema fields empty state
+src\features\schema-management\workspace\SchemaPackageEditor.tsx:688: Discard changes dialog
+src\features\schema-management\workspace\SchemaPackageEditor.tsx:689: Discard unsaved changes?
+src\features\schema-management\workspace\SchemaPackageEditor.tsx:696: Reset to default dialog
+src\features\schema-management\workspace\SchemaPackageEditor.tsx:697: Reset this schema to its default?
+src\features\schema-management\workspace\SchemaPackageEditor.tsx:710: Confirm schema changes dialog
+src\features\schema-management\workspace\SchemaPackageWorkspacePage.tsx:145: Unsaved changes actions
+src\modules\admin\ai\AiSettingsPanel.tsx:176: AI settings
+src\modules\admin\pages\AdminPage.tsx:45: Administration sections
+src\modules\admin\users\UsersPanel.tsx:147: Link to send
+src\modules\analytics\pages\AnalyticsPage.tsx:169: Analytics tabs
+src\modules\classification\pages\ClassificationViewerPage.tsx:87: Lifecycle status summary
+src\modules\dashboard\components\DocumentsPerDayChart.tsx:19: Documents per day
+src\modules\dashboard\components\HomeKpis.tsx:28: Documents today
+src\modules\dashboard\components\HomeKpis.tsx:30: Straight-through rate
+src\modules\dashboard\components\HomeKpis.tsx:37: Waiting for review
+src\modules\dashboard\components\HomeKpis.tsx:42: Average time to complete
+src\modules\dashboard\components\PipelineTracker.tsx:21: The pipeline
+src\modules\dashboard\components\UploadDropZone.tsx:55: Upload documents
+src\modules\document-repository\components\DocumentFilters.tsx:22: Document filters
+src\modules\document-repository\components\RepositoryToolbar.tsx:21: Search documents
+src\modules\document-repository\components\RepositoryToolbar.tsx:22: Search documents
+src\modules\document-repository\pages\DocumentViewerPage.tsx:238: Document actions
+src\modules\document-repository\pages\DocumentViewerPage.tsx:278: Document summary
+src\modules\document-repository\pages\DocumentViewerPage.tsx:286: Workspace sections
+src\modules\document-repository\pages\DocumentViewerPage.tsx:295: Document viewer
+src\modules\document-repository\pages\DocumentViewerPage.tsx:299: Extraction results
+src\modules\document-repository\pages\DocumentViewerPage.tsx:305: Extraction in progress
+src\modules\document-repository\pages\DocumentViewerPage.tsx:317: Extraction summary
+src\modules\document-repository\pages\DocumentViewerPage.tsx:325: Extracted fields
+src\modules\document-repository\pages\DocumentViewerPage.tsx:329: Click to locate field in document
+src\modules\document-repository\pages\viewer\PdfViewerSurface.tsx:175: Loading document
+src\modules\document-repository\pages\viewer\ViewerSkeleton.tsx:6: Loading document workspace
+src\modules\extraction\pages\ExtractionViewerPage.tsx:251: Extraction confidence counts
+src\modules\extraction\pages\ExtractionViewerPage.tsx:297: Selected field extraction confidence
+src\modules\extraction\pages\ExtractionViewerPage.tsx:90: Loading extraction viewer
+src\modules\integrations\api-sources\ApiSourceDetailPage.tsx:264: Leave without copying?
+src\modules\integrations\api-sources\ApiSourceDetailPage.tsx:303: Turn off request signing?
+src\modules\integrations\api-sources\ApiSourceDialogs.tsx:77: Connection details
+src\modules\integrations\api-sources\ConnectionDetails.tsx:106: Copy endpoint
+src\modules\integrations\api-sources\ConnectionDetails.tsx:117: Connection summary
+src\modules\integrations\components\ConnectorConfigDialog.tsx:64: Close dialog
+src\modules\integrations\components\IntegrationConnectorGrid.tsx:158: What it does
+src\modules\integrations\components\IntegrationConnectorGrid.tsx:159: Network team request
+src\modules\integrations\components\IntegrationConnectorGrid.tsx:160: Saved name
+src\modules\integrations\components\IntegrationDestinationForm.tsx:421: Select an option
+src\modules\integrations\components\IntegrationDestinationForm.tsx:452: Optional notes for operators
+src\modules\integrations\components\IntegrationSourceForm.tsx:409: Select an option
+src\modules\integrations\components\IntegrationSourceForm.tsx:440: Optional notes for operators
+src\modules\integrations\deliveries\DeliveriesPage.tsx:56: Delivery monitoring
+src\modules\integrations\deliveries\DeliveriesPage.tsx:76: Filter by status
+src\modules\integrations\destinations\DatabaseMapping.tsx:115: Not mapped
+src\modules\integrations\destinations\DatabaseMapping.tsx:281: Table columns
+src\modules\integrations\destinations\DatabaseMapping.tsx:349: Not needed
+src\modules\integrations\destinations\DatabaseMapping.tsx:400: Changes applied on save
+src\modules\integrations\destinations\DatabaseMapping.tsx:90: Not saved
+src\modules\integrations\destinations\DestinationsPage.tsx:109: Dismiss notification
+src\modules\integrations\destinations\DestinationWizard.tsx:333: No schemas found
+src\modules\integrations\destinations\DestinationWizard.tsx:480: Only if the key is encrypted
+src\modules\integrations\destinations\DestinationWizard.tsx:548: No schemas found
+src\modules\integrations\destinations\DestinationWizard.tsx:616: Connection test result
+src\modules\integrations\destinations\DestinationWizard.tsx:621: Dismiss connection test result
+src\modules\integrations\destinations\DestinationWizard.tsx:625: Destination steps
+src\modules\integrations\destinations\FieldMapping.tsx:83: Document fields
+src\modules\integrations\destinations\FieldMapping.tsx:86: Field mapping
+src\modules\integrations\email\EmailInboxPage.tsx:69: Inbox status
+src\modules\integrations\email\EmailSetupWizard.tsx:221: Setup steps
+src\modules\integrations\email\EmailSetupWizard.tsx:239: Mail provider
+src\modules\integrations\email\EmailSetupWizard.tsx:256: AP invoices inbox
+src\modules\integrations\email\EmailSetupWizard.tsx:302: Admin console path
+src\modules\integrations\email\EmailSetupWizard.tsx:345: Unread emails only
+src\modules\integrations\email\EmailSetupWizard.tsx:346: All emails not yet imported
+src\modules\integrations\email\EmailSetupWizard.tsx:365: Emails that arrive after setup
+src\modules\integrations\email\EmailSetupWizard.tsx:366: Last 7 days
+src\modules\integrations\email\EmailSetupWizard.tsx:367: Last 30 days
+src\modules\integrations\email\EmailSetupWizard.tsx:455: Leave them where they are
+src\modules\integrations\IntegrationSourcesTabs.tsx:21: Source types
+src\modules\integrations\IntegrationsTabs.tsx:17: Integrations sections
+src\modules\integrations\overview\IntegrationsLayout.tsx:137: Integrations navigation
+src\modules\integrations\overview\IntegrationsLayout.tsx:53: Integrations navigation
+src\modules\integrations\pages\IntegrationsPreview.tsx:24: Integrations tabs
+src\modules\monitor\components\ErrorsTab.tsx:67: Search by transaction ID or description
+src\modules\monitor\components\ErrorsTab.tsx:67: Search errors
+src\modules\monitor\components\ErrorsTab.tsx:75: Error filters
+src\modules\monitor\components\ErrorsTab.tsx:99: The error log
+src\modules\monitor\components\OverviewTab.tsx:34: The overview
+src\modules\monitor\components\TransactionsTab.tsx:98: Transaction filters
+src\modules\monitoring\components\MetricCards.tsx:31: No data yet
+src\modules\monitoring\components\MetricCards.tsx:51: This chart
+src\modules\processing-status\components\ProgressTimeline.tsx:50: Document processing timeline
+src\modules\review\pages\ReviewWorkbenchPage.tsx:468: Enter the rejection reason
+src\modules\upload\pages\UploadPage.tsx:117: Upload documents
+src\modules\upload\pages\UploadPage.tsx:167: Selected files
+src\modules\validation\pages\ValidationResultPage.tsx:28: Validation result
+src\shared\components\AIDrawer.tsx:26: Bold AI assistant
+src\shared\components\AIDrawer.tsx:31: Close AI drawer
+src\shared\components\AIDrawer.tsx:62: Ask anything
+src\shared\components\DocumentPipelineRail.tsx:9: Document pipeline stages
+src\shared\components\lifecycle\LifecycleSummary.tsx:7: Processing timeline
+src\shared\components\lifecycle\LifecycleTimelineSidebar.tsx:15: Detailed processing lifecycle
+src\shared\components\lifecycle\UploadSuccessCard.tsx:27: Upload summary
+src\shared\components\Navigation.tsx:134: Close navigation menu
+src\shared\components\OverflowTabs.tsx:92: More tabs
+src\shared\components\OverflowTabs.tsx:98: More tabs
+src\shared\components\ProfileMenu.tsx:31: Signed-in user
+src\shared\components\Shell.tsx:23: Primary navigation
+src\shared\components\TestRoleSwitch.tsx:24: Signed-in roles
+src\shared\reference\ReferenceVisuals.tsx:100: Share by source
+src\shared\reference\ReferenceVisuals.tsx:49: Trend chart
+src\shared\reference\ReferenceVisuals.tsx:63: Bar chart
